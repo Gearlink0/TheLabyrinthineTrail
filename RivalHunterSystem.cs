@@ -136,7 +136,7 @@ namespace XRL
           }
         }
         if (mutationToAdd != null)
-          (rivalHunter.GetPart("Mutations") as Mutations).AddMutation(mutationToAdd.Class, levelPerMutation);
+          (rivalHunter.GetPart("Mutations") as Mutations).AddMutation(mutationToAdd, levelPerMutation);
       }
     }
 	}
